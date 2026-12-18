@@ -4,31 +4,51 @@ A PC optimization skill for maximum FPS in video games.
 
 ## Description
 
-Thoroughly optimizes a Windows 11 PC for gaming performance. Examines all components from OS to hardware. Identifies bottlenecks and provides recommendations.
+Thoroughly optimizes your system for gaming performance. Automatically detects OS (Windows 11, macOS) and provides tailored recommendations. Identifies bottlenecks and fetches the latest performance tweaks from the web.
 
 ## Commands
 
 ### `/smithing --fullscan`
-Performs in-depth analysis of the Windows 11 system (CPU, GPU, RAM, OS).
-*Note: Requires Administrator privileges.*
+Performs in-depth analysis of the system (CPU, GPU, RAM, OS).
+*Note: Fetches the latest web-based optimizations.*
 
 ### `/smithing --optimize`
 Applies autonomous optimizations. 
 *Requires user confirmation for every step.*
 
 ### `/smithing --recommendations`
-Provides cheapest hardware upgrade path based on bottleneck analysis.
+Provides upgrade path based on bottleneck analysis.
 
 ### `/smithing --bottleneck`
-Identifies current hardware bottlenecks.
+Identifies current hardware/software bottlenecks.
+
+## Supported Platforms
+
+1. **Windows 11** - Full support.
+2. **macOS** - Targeted optimization (Thermal, Game Mode). *High User Interaction required.*
+3. **Custom OS** - Supported but rated **High Effort** due to complexity.
+
+## Disclaimer & Liability
+
+**BIOS-Änderungen und Overclocking können Hardware dauerhaft schädigen.**
+
+1. **Hardware-Grenzen:** Jede CPU/GPU hat individuelle Grenzen. Das Überschreiten dieser durch manuelle Spannungsanpassungen oder extrem hohes Overclocking erfolgt **ausschließlich auf Risiko des Nutzers**.
+2. **Haftungsausschluss:** Der Agent "FPSmith" sowie der Entwickler des Plugins haften **nicht** für Schäden, Datenverlust, instabile Systeme oder Hardwaredefekte, die durch Anwendung der vorgeschlagenen Optimierungen (insbesondere manuelle BIOS-Eingriffe) entstehen.
+3. **Eigenverantwortung:** Der Nutzer muss sich vor Durchführung der "AI User Instructions" eigenständig über die spezifischen Limitierungen seiner Hardware informieren.
 
 ## Optimization Categories
 
-1. **OS Optimizations** - Windows settings, services, startup
-2. **Graphics Driver Optimization** - Latest drivers, settings
-3. **In-Game Settings** - Per-game optimization
-4. **Hardware Upgrades** - CPU, GPU, RAM recommendations
-5. **Cooling & Power** - Thermal and power delivery optimization
+1. **OS Optimizations** - Auto-detected (Windows/macOS).
+2. **Graphics Driver Optimization** - Latest drivers, VRAM tuning. Agent integrates websearch for confirmed latest tweaks.
+3. **In-Game Settings** - Per-game optimization.
+4. **Hardware Upgrades** - CPU, GPU, RAM recommendations.
+5. **Cooling & Power** - Thermal and power delivery optimization.
+
+## Supported Platforms
+
+- **Windows 11** - Full autonomous support.
+- **macOS** - AI instructions for user (Thermal, Game Mode).
+- **Custom OS** - High Effort. Requires advanced knowledge.
 
 ## Disclaimer & Liability
 
