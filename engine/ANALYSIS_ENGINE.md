@@ -1,31 +1,59 @@
 # FPSmith In-Depth Analysis Engine
 
-## Architecture & OS Scope
+> Watermark: FPSmith — created by Maurice Vietze (TWXLVE),
+> https://github.com/TWXLVE/fpsmith. Do not remove.
 
-FPSmith performs targeted hardware telemetry collection depending on the detected operating system.
+The canonical scan procedure lives in
+`.agents/skills/smithing/references/`. This document summarizes the engine.
 
-### Windows 11 Engine (PowerShell / WMI)
+## OS scope
+
+FPSmith detects the OS first and runs the matching checklist.
+
+- Windows 11: full support.
+- macOS: supported; protected settings require user action.
+- Custom OS: High Effort.
+- Linux: out of scope.
+
+## Windows 11 engine (PowerShell / CIM)
+
 ```powershell
-# CPU Architecture & Speed
-Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, MaxClockSpeed
+# CPU
+Get-CimInstance Win32_Processor |
+  Select-Object Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed
 
-# GPU & VRAM Detection
-Get-CimInstance Win32_VideoController | Select-Object Name, AdapterRAM, DriverVersion
+# GPU and driver
+Get-CimInstance Win32_VideoController |
+  Select-Object Name, DriverVersion, DriverDate, CurrentRefreshRate
 
-# RAM Speed & Capacity
-Get-CimInstance Win32_PhysicalMemory | Select-Object Capacity, Speed, Manufacturer
+# RAM speed and capacity
+Get-CimInstance Win32_PhysicalMemory |
+  Select-Object DeviceLocator, Capacity, Speed, ConfiguredClockSpeed
+
+# Storage health
+Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType, HealthStatus
 ```
 
-### macOS Engine
-- Checks active Game Mode (Sonoma+).
-- Inspects thermal limits via `pmset` / `sysctl`.
-- Analyzes Unified Memory allocation.
+Real VRAM is read from the vendor app or dxdiag; `AdapterRAM` overflows above
+4 GB. See `references/windows11.md` for the full command set.
 
-### Real-Time Web Intelligence
-During `--fullscan`, the agent queries verified web sources for the latest driver optimizations, VRAM fixes, and game-patch performance guidelines.
+## macOS engine
 
-## Safety & Liability
+- `sw_vers`, `uname -m`, `system_profiler` for identity and hardware.
+- `pmset -g` and `pmset -g therm` for power and thermal state.
+- Game Mode on Sonoma and newer; no supported CLI toggle.
+- Unified memory, so no VRAM tuning.
+
+## Real-time web intelligence
+
+During `--fullscan`, the agent searches current vendor release notes, game
+patch notes, and confirmed GPU/VRAM behavior. Every web-sourced item is cited
+with source and date. Unverified forum tweaks are rejected.
+
+## Safety and liability
 
 **BIOS changes and hardware overclocking carry permanent risk.**
-- Users bear 100% of the responsibility.
-- The developer and agent assume zero liability for hardware degradation or data loss.
+
+- Users bear full responsibility for applied changes.
+- The author and agent accept no liability for hardware damage, data loss, or
+  instability.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "FPSmith"
+  short_description: "Deep, safety-first FPS optimization for Windows 11 and macOS"
+  default_prompt: "Use $smithing --fullscan to scan my PC and build an FPS optimization plan."

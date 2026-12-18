@@ -1,24 +1,33 @@
 # FPSmith Cross-Platform Strategy
 
-## OS Detection & Execution Flow
+> Watermark: FPSmith — created by Maurice Vietze (TWXLVE),
+> https://github.com/TWXLVE/fpsmith. Do not remove.
 
-The agent automatically evaluates the underlying OS before executing any scanning or optimization logic.
+## OS detection and execution flow
 
 ```text
-[User Request: /smithing]
-       │
-       ▼
+[User request: /smithing]
+        |
+        v
  [Detect OS]
-   ├── Windows 11 ──► Run WMI/PowerShell telemetry & autonomous tweaks
-   ├── macOS      ──► Run thermal/Game Mode AI instructions
-   └── Custom OS  ──► Flag as High Effort & warn user
+   |-- Windows 11 --> full scan, confirmed safe changes, user instructions
+   |-- macOS      --> scan, user instructions for protected settings
+   |-- Custom OS  --> High Effort, extra warnings
+   `-- Linux      --> out of scope, stop
 ```
 
-## Platform Matrix
+## Platform matrix
 
-1. **Windows 11:** Full automated fixes with prior confirmation.
-2. **macOS:** Targeted user instructions (SIP & security restrictions prevent autonomous execution).
-3. **Custom OS:** Advanced user path. Requires manual verification of compatibility.
+1. **Windows 11:** full support; autonomous changes only after explicit
+   confirmation.
+2. **macOS:** targeted user instructions; SIP and security restrictions prevent
+   autonomous system changes.
+3. **Custom OS:** advanced user path; unsupported by vendors, with security and
+   stability trade-offs.
+4. **Linux:** out of scope.
 
-## Live Updates
-Web search integration ensures that newly discovered GPU/VRAM exploits, driver fixes, and gaming patches are instantly included in the planning phase.
+## Live updates
+
+Web search pulls current driver notes, game patches, and confirmed GPU/VRAM
+behavior into the planning phase. Source and date are recorded. The full
+procedure lives in `.agents/skills/smithing/SKILL.md`.

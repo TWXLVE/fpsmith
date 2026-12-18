@@ -1,0 +1,15 @@
+{
+  "name": "fpsmith",
+  "description": "FPSmith — deep, safety-first gaming performance optimization for Windows 11 and macOS.",
+  "owner": {
+    "name": "Maurice Vietze (TWXLVE)",
+    "url": "https://github.com/TWXLVE"
+  },
+  "plugins": [
+    {
+      "name": "fpsmith",
+      "source": "./",
+      "description": "Scans your PC, finds FPS bottlenecks, applies confirmed safe optimizations, and writes instructions for BIOS, overclocking, and OS reinstalls."
+    }
+  ]
+}
