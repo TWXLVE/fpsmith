@@ -32,9 +32,9 @@ Identifies current hardware/software bottlenecks.
 
 **BIOS-Änderungen und Overclocking können Hardware dauerhaft schädigen.**
 
-1. **Hardware-Grenzen:** Jede CPU/GPU hat individuelle Grenzen. Das Überschreiten dieser durch manuelle Spannungsanpassungen oder extrem hohes Overclocking erfolgt **ausschließlich auf Risiko des Nutzers**.
-2. **Haftungsausschluss:** Der Agent "FPSmith" sowie der Entwickler des Plugins haften **nicht** für Schäden, Datenverlust, instabile Systeme oder Hardwaredefekte, die durch Anwendung der vorgeschlagenen Optimierungen (insbesondere manuelle BIOS-Eingriffe) entstehen.
-3. **Eigenverantwortung:** Der Nutzer muss sich vor Durchführung der "AI User Instructions" eigenständig über die spezifischen Limitierungen seiner Hardware informieren.
+1. **Hardware Limits:** Every CPU/GPU has its own limits. Exceeding these limits through manual voltage adjustments or extremely high overclocking is **entirely at the user's own risk**.
+2. **Disclaimer:** Neither the agent “FPSmith” nor the plugin’s developer is **liable** for any damage, data loss, system instability, or hardware defects resulting from the application of the suggested optimizations (particularly manual BIOS modifications).
+3. **Personal Responsibility:** Before following the “AI User Instructions,” the user must independently inform themselves about the specific limitations of their hardware.
 
 ## Optimization Categories
 
@@ -54,9 +54,9 @@ Identifies current hardware/software bottlenecks.
 
 **BIOS-Änderungen und Overclocking können Hardware dauerhaft schädigen.**
 
-1. **Hardware-Grenzen:** Jede CPU/GPU hat individuelle Grenzen. Das Überschreiten dieser durch manuelle Spannungsanpassungen oder extrem hohes Overclocking erfolgt **ausschließlich auf Risiko des Nutzers**.
-2. **Haftungsausschluss:** Der Agent "FPSmith" sowie der Entwickler des Plugins haften **nicht** für Schäden, Datenverlust, instabile Systeme oder Hardwaredefekte, die durch Anwendung der vorgeschlagenen Optimierungen (insbesondere manuelle BIOS-Eingriffe) entstehen.
-3. **Eigenverantwortung:** Der Nutzer muss sich vor Durchführung der "AI User Instructions" eigenständig über die spezifischen Limitierungen seiner Hardware informieren.
+1. **Hardware Limits:** Every CPU/GPU has its own limits. Exceeding these limits through manual voltage adjustments or extremely high overclocking is **entirely at the user's own risk**.
+2. **Disclaimer:** Neither the agent “FPSmith” nor the plugin’s developer is **liable** for any damage, data loss, system instability, or hardware defects resulting from the application of the suggested optimizations (particularly manual BIOS modifications).
+3. **Personal Responsibility:** Before following the “AI User Instructions,” the user must independently inform themselves about the specific limitations of their hardware.
 
 ## Watermark
 
