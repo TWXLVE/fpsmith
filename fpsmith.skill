@@ -1,0 +1,43 @@
+# FPSmith Skill
+
+A PC optimization skill for maximum FPS in video games.
+
+## Description
+
+Thoroughly optimizes a PC for gaming performance. Examines all components from OS to hardware. Identifies bottlenecks and provides recommendations.
+
+## Commands
+
+### `/smithing --fullscan`
+Performs in-depth analysis of the entire PC system.
+
+### `/smithing --optimize`
+Applies optimizations identified in the fullscan.
+
+### `/smithing --recommendations`
+Provides hardware and software recommendations.
+
+### `/smithing --bottleneck`
+Identifies current bottlenecks.
+
+## Optimization Categories
+
+1. **OS Optimizations** - Windows settings, services, startup
+2. **Graphics Driver Optimization** - Latest drivers, settings
+3. **In-Game Settings** - Per-game optimization
+4. **Hardware Upgrades** - CPU, GPU, RAM recommendations
+5. **Cooling & Power** - Thermal and power delivery optimization
+
+## Risk Warning
+
+**ALL changes carry risk.** The user is solely responsible for any damage or data loss. Must have technical knowledge. Optimizations vary by hardware.
+
+## Watermark
+
+FPSmith - Optimized by [Your Name]. Contact: [your-reference].
+
+Unauthorized removal or modification is prohibited under the MIT license terms.
+
+## License
+
+MIT License. Free to use and distribute. Not for commercial use.
