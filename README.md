@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/header.png" alt="FPSmith — anvil logo and FPSMITH wordmark with the tagline Clear tuning. Clear fps gains. All in one agent." width="100%">
+</p>
+
 # FPSmith
 
 **Deep, safety-first gaming performance optimization for Windows 11 and macOS.**
@@ -168,6 +172,7 @@ confirmed GPU/VRAM behavior, and cites source and date.
 
 ```text
 fpsmith/
+├── assets/                         # Header banner and logo
 ├── .agents/skills/smithing/        # Canonical skill (SKILL.md + references)
 ├── .claude-plugin/                 # Claude Code plugin + marketplace manifests
 ├── .opencode/                      # OpenCode command and primary agent
