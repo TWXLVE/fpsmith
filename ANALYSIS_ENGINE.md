@@ -1,35 +1,31 @@
-# FPSmith In-Depth Analysis Implementation
+# FPSmith In-Depth Analysis Engine
 
-## Hardware Analysis Engine (Windows 11)
+## Architecture & OS Scope
 
-The analysis engine uses Windows Management Instrumentation (WMI) and PowerShell to probe hardware telemetry.
+FPSmith performs targeted hardware telemetry collection depending on the detected operating system.
 
-### Logic (PowerShell / WMI)
-
+### Windows 11 Engine (PowerShell / WMI)
 ```powershell
-# Get CPU Info
+# CPU Architecture & Speed
 Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, MaxClockSpeed
 
-# Get GPU Info
-Get-PnpDevice | Where-Object { $_.Class -eq "Display" } | Select-Object FriendlyName
+# GPU & VRAM Detection
+Get-CimInstance Win32_VideoController | Select-Object Name, AdapterRAM, DriverVersion
 
-# Get RAM Info
+# RAM Speed & Capacity
 Get-CimInstance Win32_PhysicalMemory | Select-Object Capacity, Speed, Manufacturer
-
-# Check Windows Version
-(Get-CimInstance Win32_OperatingSystem).Version
 ```
 
-### Analysis Workflow
-1. **OS Check:** Verify Windows 11.
-2. **Telemetry Collection:** Query CPU/GPU/RAM metrics.
-3. **Bottleneck Mapping:** Compare component performance ratios.
-4. **Recommendation Engine:** Matches hardware profile to optimal gaming configs.
+### macOS Engine
+- Checks active Game Mode (Sonoma+).
+- Inspects thermal limits via `pmset` / `sysctl`.
+- Analyzes Unified Memory allocation.
 
-## Disclaimer & Liability (CRITICAL)
+### Real-Time Web Intelligence
+During `--fullscan`, the agent queries verified web sources for the latest driver optimizations, VRAM fixes, and game-patch performance guidelines.
 
-**BIOS-Änderungen und Overclocking können Hardware dauerhaft schädigen.**
+## Safety & Liability
 
-1. **Hardware-Grenzen:** Jede CPU/GPU hat individuelle Grenzen. Das Überschreiten dieser durch manuelle Spannungsanpassungen oder extrem hohes Overclocking erfolgt **ausschließlich auf Risiko des Nutzers**.
-2. **Haftungsausschluss:** Der Agent "FPSmith" sowie der Entwickler des Plugins haften **nicht** für Schäden, Datenverlust, instabile Systeme oder Hardwaredefekte, die durch Anwendung der vorgeschlagenen Optimierungen (insbesondere manuelle BIOS-Eingriffe) entstehen.
-3. **Eigenverantwortung:** Der Nutzer muss sich vor Durchführung der "AI User Instructions" eigenständig über die spezifischen Limitierungen seiner Hardware informieren.
+**BIOS changes and hardware overclocking carry permanent risk.**
+- Users bear 100% of the responsibility.
+- The developer and agent assume zero liability for hardware degradation or data loss.

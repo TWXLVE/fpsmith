@@ -2,12 +2,12 @@
 
 | Option | Action | Impact | Type | Risk |
 | :--- | :--- | :--- | :--- | :--- |
-| OS Debloat | Disable background services | Moderate | Autonomous | Low |
-| Driver Update | Update GPU/Chipset drivers | High | Autonomous | Low |
-| BIOS Settings | XMP/EXPO, PBO/Curve Opt | High | User | High |
-| Power Plan | Set to "High Performance" | Low | Autonomous | Low |
-| Clean OS Install| Reinstall Windows | Very High | User | Medium |
-| Fan Curve | Custom thermal profile | Moderate | Autonomous | Medium |
-| Overclocking | GPU/CPU Core & Mem | High | User | High |
+| OS Debloat | Disable telemetry & background services | Moderate | Autonomous | Low |
+| Driver Update | Update GPU drivers & VRAM settings | High | Autonomous | Low |
+| BIOS Tuning | XMP/EXPO, Resizable BAR, PBO | Very High | User Instruction | High |
+| Power Plan | Force Ultimate/High Performance | Low | Autonomous | Low |
+| Clean OS Install| Reinstall clean Windows/macOS image | Very High | User Instruction | Medium |
+| Cooling & Fans | Adjust custom thermal curves | Moderate | Autonomous | Medium |
+| Overclocking | GPU/CPU Core & Memory tuning | High | User Instruction | Very High |
 
-*Note: Autonomous actions require user confirmation. User actions require detailed guidance.*
+*Note: Autonomous actions require user confirmation. User instructions require manual execution.*
