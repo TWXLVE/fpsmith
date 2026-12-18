@@ -77,4 +77,4 @@ See [`docs/LICENSE`](docs/LICENSE).
 
 ---
 
-*FPSmith – Optimized by [Your Name]. Contact: [your-reference].*
+*FPSmith – Created by Maurice "TWXLVE" Vietze.*

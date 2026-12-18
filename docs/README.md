@@ -35,7 +35,7 @@ Usage:
 
 ## Watermark
 
-FPSmith - Optimized by [Your Name]. Contact: [your-reference].
+FPSmith - Created by Maurice "TWXLVE" Vietze.
 Unauthorized removal or modification of this watermark violates the license terms.
 
 ## License
