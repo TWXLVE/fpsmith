@@ -4,21 +4,23 @@ A PC optimization skill for maximum FPS in video games.
 
 ## Description
 
-Thoroughly optimizes a PC for gaming performance. Examines all components from OS to hardware. Identifies bottlenecks and provides recommendations.
+Thoroughly optimizes a Windows 11 PC for gaming performance. Examines all components from OS to hardware. Identifies bottlenecks and provides recommendations.
 
 ## Commands
 
 ### `/smithing --fullscan`
-Performs in-depth analysis of the entire PC system.
+Performs in-depth analysis of the Windows 11 system (CPU, GPU, RAM, OS).
+*Note: Requires Administrator privileges.*
 
 ### `/smithing --optimize`
-Applies optimizations identified in the fullscan.
+Applies autonomous optimizations. 
+*Requires user confirmation for every step.*
 
 ### `/smithing --recommendations`
-Provides hardware and software recommendations.
+Provides cheapest hardware upgrade path based on bottleneck analysis.
 
 ### `/smithing --bottleneck`
-Identifies current bottlenecks.
+Identifies current hardware bottlenecks.
 
 ## Optimization Categories
 
@@ -28,9 +30,13 @@ Identifies current bottlenecks.
 4. **Hardware Upgrades** - CPU, GPU, RAM recommendations
 5. **Cooling & Power** - Thermal and power delivery optimization
 
-## Risk Warning
+## Disclaimer & Liability
 
-**ALL changes carry risk.** The user is solely responsible for any damage or data loss. Must have technical knowledge. Optimizations vary by hardware.
+**BIOS-Änderungen und Overclocking können Hardware dauerhaft schädigen.**
+
+1. **Hardware-Grenzen:** Jede CPU/GPU hat individuelle Grenzen. Das Überschreiten dieser durch manuelle Spannungsanpassungen oder extrem hohes Overclocking erfolgt **ausschließlich auf Risiko des Nutzers**.
+2. **Haftungsausschluss:** Der Agent "FPSmith" sowie der Entwickler des Plugins haften **nicht** für Schäden, Datenverlust, instabile Systeme oder Hardwaredefekte, die durch Anwendung der vorgeschlagenen Optimierungen (insbesondere manuelle BIOS-Eingriffe) entstehen.
+3. **Eigenverantwortung:** Der Nutzer muss sich vor Durchführung der "AI User Instructions" eigenständig über die spezifischen Limitierungen seiner Hardware informieren.
 
 ## Watermark
 
