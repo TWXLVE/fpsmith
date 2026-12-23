@@ -30,4 +30,4 @@
 
 Web search pulls current driver notes, game patches, and confirmed GPU/VRAM
 behavior into the planning phase. Source and date are recorded. The full
-procedure lives in `.agents/skills/smithing/SKILL.md`.
+procedure lives in `skills/smithing/SKILL.md`.

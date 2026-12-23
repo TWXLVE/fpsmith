@@ -12,7 +12,7 @@ plan and updates it with current web sources. Impact ranges vary by hardware.
 | 2 | GPU driver update | Vendor installer | 0–10% | Low | Low | Autonomous |
 | 3 | Dual-channel RAM / XMP-EXPO | Hardware or BIOS | 5–30% | Low–Medium | Medium | User |
 | 4 | Resizable BAR | BIOS + GPU support | 0–10% | Low | Medium | User |
-| 5 | Power plan / Game Mode | Settings | 0–3% | Low | Low | Autonomous |
+| 5 | Power plan / visual effects / Game Mode | Settings | 0–3% | Low | Low | Autonomous |
 | 6 | Startup, overlay, and DVR cleanup | Settings | 0–5%, better 1% lows | Low | Low | Autonomous |
 | 7 | HAGS test | Reboot | −2–5% either way | Low | Low | Test |
 | 8 | VBS / memory integrity off | Reboot | 0–15% | Low | Medium | User |
@@ -22,6 +22,7 @@ plan and updates it with current web sources. Impact ranges vary by hardware.
 | 12 | CPU / platform upgrade | Hardware | Large if CPU-bound | High | Medium | User |
 | 13 | Clean OS install | Backup | 5–20% if degraded | High | Medium | User |
 | 14 | Custom OS (LTSC, AtlasOS, ReviOS) | Reinstall | 0–10%, trade-offs | Very High | High | User |
+| 15 | NVIDIA app / GPU control-panel profile (power mode, latency, filtering, VRR/cap) | Driver panel | 0–5%, latency/title-dependent | Low | Low | Guided |
 
 *Autonomous actions require explicit confirmation. User instructions require
 manual execution. No guarantees; measure before and after.*

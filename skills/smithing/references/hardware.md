@@ -40,6 +40,8 @@ Ranges are rough and hardware-dependent. Never present them as guarantees.
 | VBS / memory integrity off | 0–15% | Security trade-off |
 | HAGS toggle | −2–5% either way | Test, do not assume |
 | Power plan / mode | 0–3% | Bigger on laptops |
+| Windows visual effects off/custom (`Darstellungsoptionen`) | 0–2% | Less UI/compositor work; mainly responsiveness and 1% lows |
+| NVIDIA app / Control Panel 3D profile | 0–5%, lower latency | Title-dependent; power mode, low-latency mode, filtering |
 | Startup and overlay cleanup | 0–5%, better 1% lows | Smoothness more than peak FPS |
 | Thermal repaste | Restores lost clocks | Only if throttling is measured |
 | GPU undervolt | +3–10% via thermal headroom | Advanced, user-driven |

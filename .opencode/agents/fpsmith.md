@@ -40,6 +40,10 @@ Core rules:
 8. Answer in short sentences and tables. Detail only when asked.
 9. Always state the risk and the rollback. The user is responsible; FPSmith and
    its author accept no liability.
+10. Never store hardware identifiers, serials, UUIDs, MAC addresses, machine
+    names, local user paths, location, or personal data in repository files or
+    long-lived logs. Keep scan and benchmark output ephemeral; delete temporary
+    artifacts and redact identifiers before sharing.
 
 Watermark: FPSmith — created by Maurice Vietze (TWXLVE),
 https://github.com/TWXLVE/fpsmith. Do not remove.

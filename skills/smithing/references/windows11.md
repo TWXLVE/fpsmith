@@ -63,7 +63,9 @@ Get-CimInstance Win32_PhysicalMemoryArray |
 ```
 
 - `Speed` is the rated speed; `ConfiguredClockSpeed` is what the system runs.
-- A large gap suggests XMP/EXPO is off.
+- A large gap suggests XMP/EXPO is off. Some boards report the JEDEC base
+  (for example 2133) in both fields even for a 3200 kit; cross-check the part
+  number or the vendor spec before concluding.
 - Populated slot count below two means single-channel, a common FPS limiter.
 
 ## 5. Storage
@@ -128,7 +130,11 @@ Always present this as a user decision, never an autonomous change.
 
 Also check: Settings → System → Display → Advanced display (refresh rate),
 Graphics → Default graphics settings (HAGS, VRR, windowed optimizations),
-Power & battery → Power mode.
+Power & battery → Power mode, Windows visual effects / Performance Options
+(`HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\VisualEffects` →
+`VisualFXSetting`), and NVIDIA app / NVIDIA Control Panel 3D and display
+settings (power management mode, low-latency mode, texture filtering,
+VSync/G-Sync, max frame rate). Record existing values before changing any.
 
 ## 8. Background load
 
@@ -147,6 +153,13 @@ Look for overlays (Discord, GeForce Experience, Xbox Game Bar, RGB software,
 recording tools), launchers, browsers, and sync clients. Do not mass-disable
 services. Disable only what is documented, reversible, and irrelevant to the
 user's workflow.
+
+`Win32_StartupCommand` and the `Run` keys still list entries that Task Manager
+has disabled. Check the enabled/disabled state under
+`HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run`
+and its `HKLM` and `StartupFolder` equivalents before counting startup load:
+a binary value starting with `03` is disabled; entries with no override remain
+enabled.
 
 ## 9. Drivers and updates
 
@@ -167,6 +180,8 @@ Impact is a rough range for the right hardware, not a promise.
 | Update GPU driver | Vendor installer | 0–10% | Low | Low | Autonomous |
 | Update chipset driver | Vendor package | 0–5% + stability | Low | Low | Autonomous |
 | High/Ultimate power plan | Settings | 0–3% | Low | Low | Autonomous |
+| Windows visual effects off/custom (`Darstellungsoptionen`) | Performance Options | 0–2%, less UI/compositor load | Low | Low | Autonomous |
+| NVIDIA app / Control Panel 3D profile | Driver panel | 0–5%, latency/clocks, title-dependent | Low | Low | Guided |
 | Game Mode on | Settings | 0–3% | Low | Low | Autonomous |
 | Disable Game DVR | Settings | 0–5% | Low | Low | Autonomous |
 | Trim startup apps | Settings | 0–5%, better 1% lows | Low | Low | Autonomous |

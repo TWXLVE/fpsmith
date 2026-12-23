@@ -9,7 +9,7 @@
     {
       "name": "fpsmith",
       "source": "./",
-      "description": "Scans your PC, finds FPS bottlenecks, applies confirmed safe optimizations, and writes instructions for BIOS, overclocking, and OS reinstalls."
+      "description": "Scans your PC, finds FPS bottlenecks, proposes safe optimizations with rollback, and writes user instructions for BIOS, overclocking, hardware, and OS reinstalls."
     }
   ]
 }

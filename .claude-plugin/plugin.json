@@ -2,14 +2,14 @@
   "name": "fpsmith",
   "displayName": "FPSmith",
   "version": "1.0.0",
-  "description": "Deep, safety-first gaming performance optimization for Windows 11 and macOS. Scans hardware, finds bottlenecks, and separates safe automated changes from user-only steps.",
+  "description": "Deep, safety-first gaming performance optimization for Windows 11 and macOS. Scans hardware, finds bottlenecks, and separates confirmed safe changes from user-only BIOS, overclocking, and hardware steps.",
   "author": {
     "name": "Maurice Vietze (TWXLVE)",
     "url": "https://github.com/TWXLVE"
   },
   "homepage": "https://github.com/TWXLVE/fpsmith",
   "repository": "https://github.com/TWXLVE/fpsmith",
-  "license": "FPSmith-Non-Commercial-1.0",
+  "license": "LicenseRef-FPSmith-Non-Commercial-1.0",
   "keywords": [
     "fps",
     "gaming",
@@ -18,9 +18,10 @@
     "macos",
     "bottleneck"
   ],
-  "skills": [
-    "./.agents/skills/"
-  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/TWXLVE/fpsmith#readme",
+  "supportUrl": "https://github.com/TWXLVE/fpsmith/issues",
+  "privacyPolicyUrl": "https://github.com/TWXLVE/fpsmith/blob/main/docs/PRIVACY.md",
   "metadata": {
     "author": "Maurice Vietze (TWXLVE)",
     "watermark": "FPSmith — created by Maurice Vietze (TWXLVE) — https://github.com/TWXLVE/fpsmith"

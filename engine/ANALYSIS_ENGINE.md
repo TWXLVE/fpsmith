@@ -4,7 +4,7 @@
 > https://github.com/TWXLVE/fpsmith. Do not remove.
 
 The canonical scan procedure lives in
-`.agents/skills/smithing/references/`. This document summarizes the engine.
+`skills/smithing/references/`. This document summarizes the engine.
 
 ## OS scope
 

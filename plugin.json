@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fpsmith",
+  "version": "1.0.0",
+  "description": "Safety-first gaming performance optimization for Windows 11 and macOS. Scans hardware, identifies bottlenecks, and separates confirmed safe changes from user-only BIOS, overclocking, and hardware steps.",
+  "author": {
+    "name": "Maurice Vietze (TWXLVE)",
+    "url": "https://github.com/TWXLVE"
+  },
+  "homepage": "https://github.com/TWXLVE/fpsmith",
+  "repository": "https://github.com/TWXLVE/fpsmith",
+  "license": "LicenseRef-FPSmith-Non-Commercial-1.0",
+  "keywords": [
+    "gaming",
+    "fps",
+    "windows-11",
+    "macos",
+    "performance",
+    "optimization",
+    "bottleneck",
+    "hardware",
+    "tuning",
+    "agent-skill"
+  ]
+}
